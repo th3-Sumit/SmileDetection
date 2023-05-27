@@ -1,3 +1,4 @@
+import utils.session
 import cv2
 cascadeFace = cv2.CascadeClassifier('haarscade.xml')
 cascadeSmile = cv2.CascadeClassifier('haarscade_smile.xml')
